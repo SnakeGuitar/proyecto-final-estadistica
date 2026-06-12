@@ -1,0 +1,5 @@
+Dataset,Variable,N,Media,Mediana,Desv. est.,Min,Q1,Q3,Max
+45,Tamano funcional NESMA (FSM),45,1339.6667,1232.0,835.1254,110.0,690.0,1800.0,3558.0
+45,Esfuerzo (horas-hombre),45,812.2444,703.0,535.1396,78.0,429.0,1191.0,2141.0
+429,Tamano funcional NESMA (FSM),429,977.2191,794.0,751.2368,5.0,408.0,1366.0,3724.0
+429,Esfuerzo (horas-hombre),429,2834.2587,2408.0,2067.6462,8.0,1200.0,4019.0,10151.0

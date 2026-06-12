@@ -1,0 +1,5 @@
+Dataset,Prueba,H0,H1,Estadistico,p-valor,Decision,Interpretacion
+45,Jarque-Bera,Los residuales siguen una distribucion normal,Los residuales no siguen una distribucion normal,1.370586,0.503943,No rechazar H0,Compatible con normalidad
+45,Kolmogorov-Smirnov aprox.,Los residuales estandarizados siguen una distribucion normal,Los residuales estandarizados no siguen una distribucion normal,0.099178,0.74612,No rechazar H0,Compatible con normalidad
+429,Jarque-Bera,Los residuales siguen una distribucion normal,Los residuales no siguen una distribucion normal,11.412389,0.003325,Rechazar H0,Evidencia contra normalidad
+429,Kolmogorov-Smirnov aprox.,Los residuales estandarizados siguen una distribucion normal,Los residuales estandarizados no siguen una distribucion normal,0.079369,0.008418,Rechazar H0,Evidencia contra normalidad

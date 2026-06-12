@@ -1,0 +1,20 @@
+{
+  "45": {
+    "n": 45,
+    "correlation": 0.9299283757654637,
+    "r2": 0.8647667840537924,
+    "rmse": 194.59373023317056,
+    "mae": 154.10202873010104,
+    "overestimation_cases": 22,
+    "underestimation_cases": 23
+  },
+  "429": {
+    "n": 429,
+    "correlation": 0.8994215918012559,
+    "r2": 0.8089591997983059,
+    "rmse": 902.677321878509,
+    "mae": 695.7257778561157,
+    "overestimation_cases": 242,
+    "underestimation_cases": 187
+  }
+}

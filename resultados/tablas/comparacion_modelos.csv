@@ -1,0 +1,2 @@
+Prueba,Variable comparada,Estadistico,p-valor,Decision,Nota,Criterio de seleccion
+Mann-Whitney U,Errores absolutos de prediccion,2757.0,<0.000001,Rechazar H0,Alternativa no parametrica para dos muestras independientes; Friedman requiere diseno pareado.,Normalidad no aceptada en al menos una prueba
